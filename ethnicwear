@@ -1,0 +1,94 @@
+// app/page.js ya pages/index.js
+
+export default function HomePage() {
+  return (
+    <div className="bg-white text-gray-800">
+      {/* Header */}
+      <header className="flex items-center justify-between p-4 shadow-md sticky top-0 bg-white z-50">
+        <h1 className="text-2xl font-bold text-rose-700">Ethnic Wear</h1>
+        <nav className="space-x-6 font-medium">
+          <a href="#" className="hover:text-rose-600">Home</a>
+          <a href="#" className="hover:text-rose-600">Women</a>
+          <a href="#" className="hover:text-rose-600">Men</a>
+          <a href="#" className="hover:text-rose-600">Kids</a>
+          <a href="#" className="hover:text-rose-600">Contact</a>
+        </nav>
+      </header>
+
+      {/* Hero Section */}
+      <section className="relative bg-rose-100 p-12 text-center">
+        <h2 className="text-4xl font-extrabold text-rose-800 mb-4">
+          Shalwar Qameez & Dupatta Collection
+        </h2>
+        <p className="text-lg text-gray-700 mb-6">
+          Premium Fabric • Modern Cuts • Traditional Elegance
+        </p>
+        <button className="px-6 py-3 bg-rose-700 text-white rounded-2xl shadow hover:bg-rose-800">
+          Shop Now
+        </button>
+      </section>
+
+      {/* Categories */}
+      <section className="grid grid-cols-1 md:grid-cols-3 gap-6 p-8">
+        {/* Women */}
+        <div className="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition-transform">
+          <img src="https://via.placeholder.com/400x300" alt="Women Collection" />
+          <div className="p-4">
+            <h3 className="text-xl font-bold mb-2">Women</h3>
+            <p className="text-gray-600">
+              Elegant Shalwar Qameez & Dupatta sets for women.
+            </p>
+          </div>
+        </div>
+
+        {/* Men */}
+        <div className="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition-transform">
+          <img src="https://via.placeholder.com/400x300" alt="Men Collection" />
+          <div className="p-4">
+            <h3 className="text-xl font-bold mb-2">Men</h3>
+            <p className="text-gray-600">
+              Premium stitched & unstitched Shalwar Qameez for men.
+            </p>
+          </div>
+        </div>
+
+        {/* Kids */}
+        <div className="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition-transform">
+          <img src="https://via.placeholder.com/400x300" alt="Kids Collection" />
+          <div className="p-4">
+            <h3 className="text-xl font-bold mb-2">Kids</h3>
+            <p className="text-gray-600">
+              Stylish & comfy ethnic wear for kids.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Products */}
+      <section className="p-8">
+        <h2 className="text-2xl font-bold text-rose-800 mb-6">Featured Products</h2>
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+          {[1, 2, 3, 4].map((item) => (
+            <div key={item} className="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition-transform">
+              <img src="https://via.placeholder.com/300x300" alt={`Product ${item}`} />
+              <div className="p-4">
+                <h3 className="font-semibold">Shalwar Qameez {item}</h3>
+                <p className="text-gray-600 mb-2">PKR {item * 2500}</p>
+                <button className="px-4 py-2 bg-rose-700 text-white rounded-xl hover:bg-rose-800">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-gray-100 text-center p-6 mt-8">
+        <p className="text-gray-600">
+          © {new Date().getFullYear()} Ethnic Wear. All Rights Reserved.
+        </p>
+      </footer>
+    </div>
+  );
+}
